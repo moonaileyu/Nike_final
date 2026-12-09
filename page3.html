@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>Nike — Sign In</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="page3.css">
+</head>
+
+<body class="login-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Nike home">
+      <img src="assets/shared/nike-logo.svg" alt="Nike">
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html#featured">New &amp; Featured</a>
+      <a href="page2.html">Men</a>
+      <a href="index.html#women">Women</a>
+      <a href="index.html#kids">Kids</a>
+      <a href="index.html#sale">Sale</a>
+      <a href="index.html#snkrs">SNKRS</a>
+    </nav>
+    <div class="header-tools">
+      <label class="search-box">
+        <img src="assets/shared/search.svg" alt="">
+        <input type="search" placeholder="Search" aria-label="Search">
+      </label>
+      <a class="tool-icon" href="#favorites" aria-label="Favorites"><img src="assets/shared/favorites.svg" alt=""></a>
+      <a class="tool-icon" href="#bag" aria-label="Shopping bag"><img src="assets/shared/bag.svg" alt=""></a>
+    </div>
+    <button class="menu-toggle" type="button" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="login-main">
+    <section class="login-card" aria-labelledby="login-title">
+      <img class="login-logo" src="assets/shared/nike-logo.svg" alt="Nike">
+      <h1 id="login-title">YOUR ACCOUNT<br>FOR EVERYTHING<br>NIKE</h1>
+
+      <form class="login-form" action="#" method="post">
+        <input class="login-input" type="email" name="email" placeholder="Email address" aria-label="Email address"
+          autocomplete="email">
+        <input class="login-input" type="password" name="password" placeholder="Password" aria-label="Password"
+          autocomplete="current-password">
+
+        <div class="login-options">
+          <label class="remember-me">
+            <input type="checkbox" checked>
+            <span>Keep me signed in</span>
+          </label>
+          <a class="forgot-link" href="#forgot-password">Forgotten your password?</a>
+        </div>
+
+        <p class="login-terms">By logging in, you agree to Nike's <a href="#privacy">Privacy Policy</a> and <a
+            href="#terms">Terms of Use</a>.</p>
+        <button class="sign-in-button" type="submit">SIGN IN</button>
+        <p class="join-text">Not a Member? <a href="#join">Join Us.</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <section class="footer-group footer-store">
+          <h2>Find A Store</h2>
+          <a href="page3.html">Become A Member</a>
+          <a href="page3.html">Sign Up for Email</a>
+          <a href="#feedback">Send Us Feedback</a>
+          <a href="#students">Student Discounts</a>
+        </section>
+        <section class="footer-group footer-help">
+          <h2>Get Help</h2>
+          <a href="#orders">Order Status</a>
+          <a href="#delivery">Delivery</a>
+          <a href="#returns">Returns</a>
+          <a href="#payment">Payment Options</a>
+          <a href="#inquiries">Contact Us On Nike.com Inquiries</a>
+          <a href="#other">Contact Us On All Other Inquiries</a>
+        </section>
+        <section class="footer-group footer-about">
+          <h2>About Nike</h2>
+          <a href="#news">News</a>
+          <a href="#careers">Careers</a>
+          <a href="#investors">Investors</a>
+          <a href="#sustainability">Sustainability</a>
+        </section>
+      </div>
+      <div class="social-links" aria-label="Social media">
+        <a href="#twitter" aria-label="Twitter"><img src="assets/shared/social-twitter.svg" alt=""></a>
+        <a href="#facebook" aria-label="Facebook"><img src="assets/shared/social-facebook.svg" alt=""></a>
+        <a href="#youtube" aria-label="YouTube"><img src="assets/shared/social-youtube.svg" alt=""></a>
+        <a href="#instagram" aria-label="Instagram"><img src="assets/shared/social-instagram.svg" alt=""></a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

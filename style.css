@@ -1,0 +1,279 @@
+.home-page .site-header {
+  height: 40.536px;
+}
+
+.page-content {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 1440px;
+  margin: 32px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.home-section {
+  width: calc(100% - 32px);
+  max-width: 1344px;
+  margin: 0 auto;
+}
+
+.hero-image {
+  width: 100%;
+  aspect-ratio: 1.5 / 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-copy {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.08;
+  text-transform: uppercase;
+}
+
+.hero-description {
+  max-width: 506px;
+  margin: 18px auto 0;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.dark-button,
+.light-button {
+  min-height: 39px;
+  padding: 7px 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  font-size: 15px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.dark-button {
+  color: #fff;
+  background: #111;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.product-grid,
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding-top: 12px;
+}
+
+.product-card {
+  min-width: 0;
+}
+
+.product-image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+  background: #f5f5f5;
+}
+
+.product-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 14px;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.product-info h3,
+.product-info p {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+}
+
+.product-info p {
+  color: #757575;
+}
+
+.price {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.category-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 440 / 540;
+}
+
+.category-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.light-button {
+  position: absolute;
+  left: 20px;
+  bottom: 24px;
+  color: #111;
+  background: #fff;
+}
+
+@media (min-width: 700px) {
+  .page-content {
+    gap: 56px;
+  }
+
+  .home-section {
+    width: calc(100% - 64px);
+  }
+
+  .hero-image {
+    aspect-ratio: 1.85 / 1;
+  }
+
+  .hero-copy {
+    margin-top: 32px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .product-grid,
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+    row-gap: 28px;
+  }
+
+  .product-info {
+    font-size: 15px;
+  }
+
+  .site-footer {
+    margin-top: 56px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .home-page .site-header {
+    height: 61px;
+  }
+
+  .page-content {
+    margin-top: 64px;
+    gap: 64px;
+  }
+
+  .home-section {
+    width: calc(100% - 96px);
+  }
+
+  .hero-image {
+    height: 700px;
+    aspect-ratio: 1344 / 700;
+  }
+
+  .hero-copy {
+    height: 229px;
+    margin-top: 48px;
+  }
+
+  .hero h1 {
+    font-size: 56px;
+    line-height: 60px;
+  }
+
+  .hero-description {
+    margin-top: 24px;
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .hero-actions {
+    min-height: 45px;
+    margin-top: 24px;
+    padding-top: 6px;
+  }
+
+  .airmax-section .section-title {
+    height: 52px;
+    padding-top: 12px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 441.36px);
+    gap: 0 12px;
+    padding: 12px 0 30px;
+  }
+
+  .product-image {
+    aspect-ratio: 1;
+  }
+
+  .product-info {
+    height: 69px;
+    padding-top: 21px;
+  }
+
+  .essentials-section .section-title {
+    height: 52px;
+    font-size: 23px;
+  }
+
+  .category-grid {
+    width: calc(100% + 12px);
+    margin-left: -6px;
+    padding-top: 0;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .category-card {
+    aspect-ratio: 440 / 540;
+  }
+
+  .light-button {
+    left: 48px;
+    bottom: 48px;
+  }
+
+  .home-page .site-footer {
+    margin-top: 64px;
+  }
+}
